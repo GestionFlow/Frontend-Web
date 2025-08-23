@@ -55,5 +55,21 @@ My platform is designed for college clubs, event managers, startups, and communi
 
 # UI
 
-* **Link**
+* **Link Project UI**
    * https://copilot.uxmagic.ai/preview/project/68a8539a7e697d15cad7ccfc
+   * https://copilot.uxmagic.ai/copilot/68a97e0a7e697d15cad991ae
+
+* **Dashboard**
+
+   ![Dashboard](UI/Dashboard.png)
+
+* **Login**
+
+    ![Login Screen](UI/Login.png)
+
+* **Signup**
+
+    ![Signup Screen](UI/Signup.png)
+
+    > The current Signup screen design is missing the **Sign Up** button.  
+    > It should be placed below the agreements section (similar to the Login screen’s **Sign In** button).
