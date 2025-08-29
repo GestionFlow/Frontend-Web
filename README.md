@@ -8,6 +8,9 @@ I wanted to build a platform where I could create, assign, and track issues in r
 
 My platform is designed for college clubs, event managers, startups, and community groups like NGOs who struggle with organizing tasks smoothly. I want to give them a simple yet powerful way to assign, track, and collaborate on issues in real time without the complexity of heavy project management tools.
 
+* **ChatGPT Prompt Link**
+    * https://chatgpt.com/share/68b1b1e4-f91c-8006-87d9-1171e77f1688
+
 # Core Features
 
 * **Task & Issue Management**
@@ -73,3 +76,25 @@ My platform is designed for college clubs, event managers, startups, and communi
 
     > The current Signup screen design is missing the **Sign Up** button.  
     > It should be placed below the agreements section (similar to the Login screen’s **Sign In** button).
+
+
+* **Kanban**
+
+   ![Kanban Screen](UI/Kanban.png)
+
+* **Chat**
+
+   ![Chat Section](UI/Chat_Area.png)
+
+* **Task-Creation-PopUp**
+
+   ![Task Creation PopUp](UI/Task-Creation-PopUp.png)
+
+
+# Architecture
+
+* **Microservice**
+
+* **ER Diagram**
+
+    ![ER Diagram](Assets/ER_Diagram.png)
