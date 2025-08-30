@@ -95,6 +95,6 @@ My platform is designed for college clubs, event managers, startups, and communi
 
 * **Microservice**
 
-* **ER Diagram**
+* **ER Diagram** (For Database)
 
-    ![ER Diagram](Assets/ER_Diagram.png)
+    ![ER Diagram](Assets/DB/ER_Diagram.png)
